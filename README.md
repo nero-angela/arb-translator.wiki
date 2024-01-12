@@ -2,14 +2,22 @@
 It is an extension that translates [ARB(Application Resource Bundle)](https://github.com/google/app-resource-bundle/wiki/ApplicationResourceBundleSpecification) files using Google Translator.
 
 ## How to use
+### There are no translated arb files
+<img src="https://github.com/nero-angela/arb-translator/assets/26322627/c468c3ea-e699-439c-8a4e-bf560493c01c" alt="arb translator initialize gif" height="500px" />
+
 1. Prepare an arb file that will be the source of translation.
 1. Run `Arb Translator : Initialize`.
 1. Select source arb file.
-1. Select the list of languages you would like to translate to.
+1. Choose `Select` to select language list to translate.
 1. Run `Arb Translator : Translate`.
 
-![arb translator demo - 1 0](https://github.com/nero-angela/arb-translator/assets/26322627/a53a716e-00d0-4c67-bbe7-624f10376ba2)
+### There are translated arb files
+<img src="https://github.com/nero-angela/arb-translator/assets/26322627/6858cfe2-4985-4116-a148-c19b678d02e2" alt="arb translator migration gif" />
 
+1. Run `Arb Translator : Initialize`.
+1. Select source arb file.
+1. Choose `Load` to load languages from arb files to translate.
+1. Run the `Arb Translator: Exclude Translation` command to avoid duplicate translation of already translated values.
 
 ## Terms
 - `arb` : Application Resource Bundle (abbr. ARB) is a JSON-based localization resource format.
@@ -52,7 +60,7 @@ Because settings may differ for each project, adding settings to the project wor
 # Command
 
 ## Initialize
-- Create the initial required settings.
+- Command to add settings necessary for translation.
 - To run this command, you need an arb file that will be the translation source.
 
 ## Translate
@@ -91,19 +99,31 @@ Because settings may differ for each project, adding settings to the project wor
       }
       ```
 
+## Translation Preview
+- Command to track changes in each arb file and show the number of API calls and cached data during translation.
+<img alt="result image of translation preview command" src="https://github.com/nero-angela/arb-translator/assets/26322627/a5801e3b-93cb-421a-845a-5fac59a30f56">
+- Preview data
+  - `create` : Number of data requiring translation.
+  - `update` : Number of data that needs re-translation because the value has changed.
+  - `nCache` : Number of caches recycled during translation.
+  - `nAPI` : Number of API calls when translating.
+
+## Validate Translation
+- Command to verify translation results.
+- Validation items
+  - `key` : whether key exists or not.
+  - `Parameters` : Whether the number of parameters is the same.
+  - `Parentheses`: Whether the number of parentheses(round, curly, and square) is the same.
 
 ## Exclude Translation
-- This command is used when there are changes in the `sourceArb` file, but you do not want to translate them again.
+- Command to use when there are changes in the `sourceArb` file, but you do not want to translate them again.
 - Overwrites the changed `value` of `sourceArb` with `history` so that the value is not translated.
 - However, if the `key` does not exist in the `targetArb` file, translation is performed.
 
 ## Configure Target Language Code
+- Command to configure the language code to be translated.
 - This is a command that configures the language code to be translated.
 - **Option1) select**
   - Select directly from the list of supported languages. The language entered in the `targetLanguageCodeList` setting is selected by default.
 - **Option2) load**
   - The language code extracted from other arb files in the same folder as `sourceArb` is overwritten in the `targetLanguageCodeList` setting.
-
-  
-# Migration guides
-Please refer to the link for information on migrating from version `0.1` to version `1.0`.
