@@ -12,7 +12,7 @@ The starting method differs depending on whether you already have an arb file tr
 1. Select the languages you want to translate to.
 1. Run `Arb Translator : Translate`.
 
-<img src="https://github.com/nero-angela/arb-translator/assets/26322627/c468c3ea-e699-439c-8a4e-bf560493c01c" alt="arb translator initialize gif"/>
+<img src="https://github.com/nero-angela/arb-translator/assets/26322627/0e65908d-f4de-4924-aaab-fa1454831f20" alt="arb translator initialize gif"/>
 
 
 ### If there are translated arb files
@@ -21,7 +21,7 @@ The starting method differs depending on whether you already have an arb file tr
 1. Select `Load languages from arb files.`
 1. Run `Arb Translator: Exclude Translation` command to avoid duplicate translation of already translated values.
 
-<img src="https://github.com/nero-angela/arb-translator/assets/26322627/6858cfe2-4985-4116-a148-c19b678d02e2" alt="arb translator migration gif" />
+<img src="[https://github.com/nero-angela/arb-translator/assets/26322627/6858cfe2-4985-4116-a148-c19b678d02e2" alt="arb translator migration gif](https://github.com/nero-angela/arb-translator/assets/26322627/b94b1f99-a37c-4f20-9ad0-e7dfa258898d)" />
 
 ## Terms
 - `arb` : Application Resource Bundle (abbr. ARB) is a JSON-based localization resource format.
