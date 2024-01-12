@@ -1,23 +1,27 @@
 # Arb Translator
 It is an extension that translates [ARB(Application Resource Bundle)](https://github.com/google/app-resource-bundle/wiki/ApplicationResourceBundleSpecification) files using Google Translator.
 
-## How to use
-### There are no translated arb files
-<img src="https://github.com/nero-angela/arb-translator/assets/26322627/c468c3ea-e699-439c-8a4e-bf560493c01c" alt="arb translator initialize gif" height="500px" />
+## How to start
+The starting method differs depending on whether you already have an arb file translated or not.
 
+### If there is no translated arb file
 1. Prepare an arb file that will be the source of translation.
 1. Run `Arb Translator : Initialize`.
 1. Select source arb file.
-1. Choose `Select` to select language list to translate.
+1. Select `Select directly from language list.`.
+1. Select the languages you want to translate to.
 1. Run `Arb Translator : Translate`.
 
-### There are translated arb files
-<img src="https://github.com/nero-angela/arb-translator/assets/26322627/6858cfe2-4985-4116-a148-c19b678d02e2" alt="arb translator migration gif" />
+<img src="https://github.com/nero-angela/arb-translator/assets/26322627/c468c3ea-e699-439c-8a4e-bf560493c01c" alt="arb translator initialize gif"/>
 
+
+### If there are translated arb files
 1. Run `Arb Translator : Initialize`.
 1. Select source arb file.
-1. Choose `Load` to load languages from arb files to translate.
-1. Run the `Arb Translator: Exclude Translation` command to avoid duplicate translation of already translated values.
+1. Select `Load languages from arb files.`
+1. Run `Arb Translator: Exclude Translation` command to avoid duplicate translation of already translated values.
+
+<img src="https://github.com/nero-angela/arb-translator/assets/26322627/6858cfe2-4985-4116-a148-c19b678d02e2" alt="arb translator migration gif" />
 
 ## Terms
 - `arb` : Application Resource Bundle (abbr. ARB) is a JSON-based localization resource format.
